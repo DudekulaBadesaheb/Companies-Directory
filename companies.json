@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp",
+    "location": "Hyderabad",
+    "industry": "Software"
+  },
+  { "id": 2, "name": "GreenFoods", "location": "Mumbai", "industry": "Food" },
+  { "id": 3, "name": "SkyNet", "location": "Bangalore", "industry": "AI" },
+  {
+    "id": 4,
+    "name": "MedicoPlus",
+    "location": "Chennai",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 5,
+    "name": "BuildIt",
+    "location": "Hyderabad",
+    "industry": "Construction"
+  },
+  {
+    "id": 6,
+    "name": "FrontLines EduTech",
+    "location": "Kurnool",
+    "industry": "IT"
+  },
+  {
+    "id": 7,
+    "name": "TCS",
+    "location": "Bangalore",
+    "industry": "IT"
+  },
+  {
+    "id": 8,
+    "name": "Wipro",
+    "location": "Bangalore",
+    "industry": "Software"
+  },
+  {
+    "id": 9,
+    "name": "Sattva",
+    "location": "Bangalore",
+    "industry": "Real estate"
+  },
+  {
+    "id": 10,
+    "name": "Prestige Group",
+    "location": "Bangalore",
+    "industry": "Real estate"
+  },
+  {
+    "id": 11,
+    "name": "Deloitte",
+    "location": "Bangalore",
+    "industry": "IT"
+  },
+  {
+    "id": 12,
+    "name": "Deloitte",
+    "location": "Hyderabad",
+    "industry": "IT"
+  },
+  {
+    "id": 13,
+    "name": "delite",
+    "location": "Bangalore",
+    "industry": "IT"
+  },
+  {
+    "id": 14,
+    "name": "Infosys",
+    "location": "Bangalore",
+    "industry": "IT"
+  },
+  {
+    "id": 15,
+    "name": "Infosys",
+    "location": "Hyderabad",
+    "industry": "IT"
+  },
+  {
+    "id": 16,
+    "name": "TCS",
+    "location": "Hyderabad",
+    "industry": "IT"
+  }
+]
